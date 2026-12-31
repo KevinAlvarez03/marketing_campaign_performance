@@ -1,0 +1,12 @@
+Metric,Before,After
+Total customer records,2240,2240
+Total variables,29,36
+Unique customer IDs,2240,2240
+Duplicate records,0,0
+Missing income values,24,24
+Marital status categories,8,6
+Constant columns,2,0
+Date columns stored as datetime,0,1
+Unreliable ages flagged,0,3
+Extreme incomes flagged,0,1
+Business features engineered,0,6
